@@ -1,0 +1,35 @@
+feature_name
+age
+tenure_months
+monthly_charges
+total_charges
+support_calls
+late_payments
+has_internet
+has_premium
+satisfaction_score
+gender_encoded
+contract_type_One year
+contract_type_Two year
+payment_method_Credit card
+payment_method_Electronic check
+payment_method_Mailed check
+city_Chennai
+city_Delhi
+city_Hyderabad
+city_Kolkata
+city_Mumbai
+city_Pune
+is_new_customer
+is_loyal_customer
+avg_monthly_spend
+charge_per_tenure
+service_score
+high_support_risk
+payment_risk
+low_satisfaction
+high_satisfaction
+age_group_young
+age_group_senior
+tenure_satisfaction
+support_satisfaction_ratio

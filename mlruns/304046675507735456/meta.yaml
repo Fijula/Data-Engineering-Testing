@@ -1,0 +1,6 @@
+artifact_location: /Users/fijula/MLOPS_AILOPS_LLMOPS/MLModelsTraining/mlruns/304046675507735456
+creation_time: 1769684398920
+experiment_id: '304046675507735456'
+last_update_time: 1769684398920
+lifecycle_stage: active
+name: customer_churn_prediction

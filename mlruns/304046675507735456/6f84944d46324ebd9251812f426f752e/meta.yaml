@@ -1,0 +1,15 @@
+artifact_uri: /Users/fijula/MLOPS_AILOPS_LLMOPS/MLModelsTraining/mlruns/304046675507735456/6f84944d46324ebd9251812f426f752e/artifacts
+end_time: 1769684402764
+entry_point_name: ''
+experiment_id: '304046675507735456'
+lifecycle_stage: active
+run_id: 6f84944d46324ebd9251812f426f752e
+run_name: Random_Forest
+run_uuid: 6f84944d46324ebd9251812f426f752e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769684400997
+status: 3
+tags: []
+user_id: fijula

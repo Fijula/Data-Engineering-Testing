@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1769684404610
+current_stage: None
+description: null
+last_updated_timestamp: 1769684404610
+name: customer_churn_model
+run_id: 1dfb691b74304d018fe3483297bdbfcc
+run_link: null
+source: /Users/fijula/MLOPS_AILOPS_LLMOPS/MLModelsTraining/mlruns/304046675507735456/1dfb691b74304d018fe3483297bdbfcc/artifacts/model
+status: READY
+status_message: null
+storage_location: /Users/fijula/MLOPS_AILOPS_LLMOPS/MLModelsTraining/mlruns/304046675507735456/1dfb691b74304d018fe3483297bdbfcc/artifacts/model
+user_id: null
+version: 1

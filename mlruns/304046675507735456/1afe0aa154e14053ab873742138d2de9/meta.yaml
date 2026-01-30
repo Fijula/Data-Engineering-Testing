@@ -1,0 +1,15 @@
+artifact_uri: /Users/fijula/MLOPS_AILOPS_LLMOPS/MLModelsTraining/mlruns/304046675507735456/1afe0aa154e14053ab873742138d2de9/artifacts
+end_time: 1769684400996
+entry_point_name: ''
+experiment_id: '304046675507735456'
+lifecycle_stage: active
+run_id: 1afe0aa154e14053ab873742138d2de9
+run_name: Logistic_Regression
+run_uuid: 1afe0aa154e14053ab873742138d2de9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769684398995
+status: 3
+tags: []
+user_id: fijula

@@ -1,0 +1,7 @@
+mlflow<3
+scikit-learn==1.8.0
+pandas>=2.0
+numpy>=1.26
+matplotlib
+seaborn
+pytest>=7.0
